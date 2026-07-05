@@ -1,0 +1,561 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+/* about0805 */
+.about-workspace {
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+.about0805 {
+  background-image: url(https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2023/11/breadscrumb.jpg);
+  background-position: center;
+  background-size: cover;
+}
+.about0805 h3 {
+  font-size: 32px;
+}
+.about0805 ul {
+  font-size: 21px;
+}
+@media (max-width: 1000px) {
+  .about0805 {
+    min-height: 5vh;
+  }
+  .about0805 ul {
+    font-size: 16px;
+  }
+  .about0805 h3 {
+    font-size: 24px;
+  }
+}
+
+/* meet-our-team-0805 */
+.img-card-meet-out-team {
+  transition: all 0.4s ease;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 10px;
+}
+.img-card-meet-out-team:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+.img-div-team {
+  transition: transform 0.5s ease;
+}
+.img-card-meet-out-team:hover .img-div-team {
+  transform: scale(1.05);
+}
+.team-img-container {
+  position: relative;
+}
+.img-div-team {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.team-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 1;
+}
+.social-icons {
+  transform: translateY(125px);
+}
+.team-img-container:hover .team-overlay {
+  opacity: 1;
+}
+.team-img-container:hover .img-div-team {
+  transform: scale(1.1);
+}
+.social-icons a {
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+  color: #56b533;
+}
+.social-icons a:hover {
+  transform: scale(1.15);
+  background-color: black;
+}
+
+/* logo-icon-team-0805 */
+.brand-img {
+  width: 125px;
+  height: auto;
+  filter: grayscale(100%);
+  opacity: 0.4;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+@media (min-width: 992px) {
+  .brand-img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  .logo-icon-team-container {
+    padding: 20px 0;
+  }
+}
+@media (max-width: 991px) {
+  .logo-icon-team-container {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 20px;
+    padding: 10px 40px;
+  }
+  .brand-img {
+    filter: grayscale(0%);
+    opacity: 1;
+    flex: 0 0 auto;
+    width: 100px;
+  }
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 5%;
+  }
+}
+
+/* home-heading-0805 */
+.carousel-item.active h5 {
+  animation: fadeInRight 1s ease forwards;
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(500px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.carousel-item.active h1 {
+  animation: fadeInLeft 1s ease forwards;
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.carousel-item.active p {
+  animation: fadeInRight1 1s ease forwards;
+}
+
+@keyframes fadeInRight1 {
+  from {
+    opacity: 0;
+    transform: translateX(500px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.carousel-item.active button {
+  animation: fadeInRightButton 1s ease forwards;
+}
+
+@keyframes fadeInRightButton {
+  from {
+    opacity: 0;
+    transform: translateY(500px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+span.badge {
+  z-index: 9999;
+  display: inline-block;
+  animation: bounceBadge 2s ease-in-out infinite;
+}
+
+@keyframes bounceBadge {
+  0%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-45px);
+  }
+}
+.slat-animation-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  display: flex;
+  overflow: hidden;
+  padding: 0;
+}
+.slat {
+  height: 100%;
+  background-color: #56b533;
+  transform: translateY(-100%);
+  animation-name: slideInSlat;
+  animation-duration: 1s;
+  animation-timing-function: cubic-bezier(0.77, 0, 0.175, 1);
+  animation-fill-mode: forwards;
+  flex-grow: 1;
+  margin-right: -1px;
+  border: none;
+}
+@keyframes slideInSlat {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.carousel-button-home-heading-0805-1 {
+  margin-left: -75px;
+}
+.carousel-button-home-heading-0805-2 {
+  margin-right: -75px;
+}
+
+/* home-apple-macbook-0805 */
+.img-card-home-apple-macbook-1 {
+  transition: all 0.4s ease;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 10px;
+}
+.img-card-home-apple-macbook-1:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+.img-div-home-apple-macbook-1 {
+  transition: transform 0.5s ease;
+}
+.img-card-home-apple-macbook-1:hover .img-div-home-apple-macbook-1 {
+  transform: scale(1.05);
+}
+.home-apple-macbook-container-1 {
+  position: relative;
+}
+.img-div-home-apple-macbook-1 {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.home-apple-macbook-container-1:hover .img-div-home-apple-macbook-1 {
+  transform: scale(1.1);
+}
+
+/* smart-watches-home */
+.smart-whatches-home-in {
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.smart-whatches-home-in:hover {
+  transition: transform 0.5s ease;
+}
+.smart-whatches-home-in:hover svg {
+  transform: scale(1.25);
+}
+
+.smart-whatches-home-in,
+.svg {
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.smart-whatches-home-in::after,
+.svg::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #56b533;
+  transition: all 0.3s ease-in-out;
+  transform: translateX(-50%);
+}
+
+.smart-whatches-home-in:hover::after,
+.svg:hover::after {
+  width: 100%;
+}
+
+/* home-limit-green */
+button.limit-home-btn:hover {
+  color: black !important;
+  border-color: black !important;
+  background-color: white;
+}
+button.limit-home-btn1:hover {
+  color: white !important;
+  border-color: white !important;
+  background-color: black;
+}
+
+.new-popular-brand-home-ahref {
+  text-decoration: none;
+  color: black;
+}
+
+.new-popular-brand-home-ahref:hover {
+  text-decoration: underline;
+  color: #56b533;
+}
+
+/* deal-of-day-home */
+.deal-of-day-home-hr {
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+}
+.deal-of-day-home-hr::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 40%;
+  left: 110%;
+  background-color: #56b533;
+  transition: all 0.3s ease-in-out;
+}
+.deal-of-day-home-hr::after {
+  width: 18%;
+  height: 10px;
+  border-radius: 10px;
+}
+
+.deal-of-day-home-in {
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+.deal-of-day-home-in:hover {
+  transition: transform 0.5s ease;
+}
+.deal-of-day-home-in:hover a {
+  transform: scale(1.05);
+  color: #56b533 !important;
+}
+
+.deal-of-day-home-in,
+.ahref {
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+  padding-bottom: 3px;
+}
+.ahref::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #56b533;
+  transition: all 0.3s ease-in-out;
+  transform: translateX(-50%);
+}
+.ahref:hover::after {
+  width: 100%;
+}
+.deal-of-day-home-container {
+  transform: translateX(-150px);
+}
+
+/* effect */
+.effect {
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 10px 0;
+  background: transparent;
+  position: relative;
+  background-color: #56b533;
+}
+
+.effect-in {
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+.effect-img {
+  color: white;
+  margin: 0 40px;
+}
+
+.effect-in img {
+  object-fit: contain;
+  filter: invert(1) opacity(0.7);
+  transition: filter 0.3s ease;
+}
+
+.effect-in img:hover {
+  filter: invert(1) opacity(1);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.effect::before,
+.effect::after {
+  margin-top: 65px;
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 200px;
+  height: 50px;
+  z-index: 2;
+}
+
+.effect::before {
+  left: 0;
+  background: linear-gradient(to right, #56b533, transparent);
+  transform: translateY(-65px);
+}
+
+.effect::after {
+  right: 0;
+  background: linear-gradient(to left, #56b533, transparent);
+  transform: translateY(-65px);
+}
+
+/* recet-view-home */
+.last-carousel-1,
+.last-carousel-2 {
+  width: 5%;
+  padding: 20px;
+}
+
+.last-carousel-1 {
+  transform: translateX(400px);
+}
+
+/* top-categories-home */
+.list-style-done {
+  list-style: dot;
+}
+
+.text-dark-top {
+  color: black;
+}
+.text-dark-top:hover {
+  color: #56b533;
+}
+
+/* home-top-search-in */
+.home-top-search-in {
+  background: url(https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2023/08/h2-bg-newsletter.jpg);
+  background-repeat: no-repeat;
+}
+
+/* contact */
+.btn-contact:hover {
+  background-color: black !important;
+}
+
+.iframe iframe {
+  filter: grayscale(100%) invert(92%) contrast(83%);
+}
+
+a.contact-0805-ahref:hover {
+  color: #56b533 !important;
+}
+
+/* grouped-product-0805 */
+.bg-black {
+  background-color: rgba(0, 0, 0, 0.95) !important;
+}
+#lightboxCarousel img {
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.zoom-container {
+    width: 600px;
+    height: 600px;
+    overflow: hidden;
+    cursor: zoom-in;
+}
+.zoom-container img {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s ease;
+    transform-origin: center center;
+}
+.zoom-container:hover img {
+    transform: scale(2);
+}
+
+.btn-plus {
+  background-color: #67b315 !important;
+  color: white !important;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.btn-minus {
+  background-color: #fff !important;
+  color: #333 !important;
+  font-size: 1.1rem;
+  line-height: 0.75;
+}
+
+.btn-plus:hover, .btn-minus:hover {
+  filter: brightness(0.9);
+}
+
+.input-container {
+  border-color: #dee2e6 !important;
+}
+
+.icon-box-1-product{
+  font-size: 18px;
+}
+
+.icon-box-1-product:hover{
+  color: #56b533;
+}
+
+/* description */
+.alt-child-1-li{
+  list-style: circle;
+}
+.alt-child-2-li{
+  list-style: dote;
+}
+
+/* a-revi */
+.revi-reting-start i:hover{
+  color: #eeb909;
+}

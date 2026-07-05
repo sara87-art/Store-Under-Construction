@@ -1,0 +1,1957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+   <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   <link rel="stylesheet" href="nav-bar.css">
+   <link rel="stylesheet" href="error.css">
+   <link rel="stylesheet" href="shop.css">
+   <link rel="stylesheet" href="foto.css">
+   <link rel="stylesheet" href="style.css">
+   <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+   <title>Document</title>
+   
+</head>
+<body>
+ 
+   <section class="Language">
+ <div class="bg-dark-1 text-white px-3 d-flex justify-content-between align-items-center">
+
+    <ul class="list-unstyled m-0">
+        <li class="nav-item dropdown">
+
+            <a class="nav-link dropdown-toggle text-decoration-none"
+               href="#"
+               role="button"
+               data-bs-toggle="dropdown">
+               Language English
+            </a>
+
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Deutsch</a></li>
+                <li><a class="dropdown-item" href="#">Italia</a></li>
+                <li><a class="dropdown-item" href="#">Requires WPML</a></li>
+            </ul>
+
+        </li>
+    </ul>
+
+    <div class="d-flex gap-4 me-3">
+
+        <span>
+            <i class="fa-solid fa-phone"></i>
+            0123.456.789
+        </span>
+
+        <span>
+            <i class="fa-solid fa-message"></i>
+            support@example.com
+        </span>
+
+    </div>
+
+</div>
+
+</section>
+<section class="header-search">
+<header class="header">
+
+  <div class="logo">
+    <img src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/02/logo.png">
+  </div>
+
+  <div class="search-box">
+
+   <select id="category">
+    <option></option>
+    <option>Camera & Photo</option>
+    <option>Computer & Laptop</option>
+    <option>Headphones</option>
+    <option>Home Appliances</option>
+    <option>Music & Video Games</option>
+    <option>Smartwatches</option>
+    <option>Television & Video</option>
+</select>
+     
+       
+
+
+
+
+    </select>
+
+    <input type="text" placeholder="Search products...">
+
+    <button>Search</button>
+
+  </div>
+
+  <div class="icons">
+
+   <i class="fa-regular fa-user"
+   data-bs-toggle="modal"
+   data-bs-target="#loginModal">
+</i>
+
+   <div class="icon-cart"
+     data-bs-toggle="offcanvas"
+     data-bs-target="#cartMenu">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span>0</span>
+
+</div>
+
+   <a href="wishlist.html" class="icon-cart">
+
+   <i class="fa-regular fa-heart"></i>
+
+   <span>0</span>
+
+</a>
+
+  </div>
+
+</header>
+</section>
+<section class="navbar-header">
+<nav class="navbar navbar-expand-lg">
+
+  <div class="container nav-bar">
+
+    <ul class="navbar-nav gap-4 align-items-center">
+      <li class="navbar-brand fw-bold ms-5fs-2">
+         <button class="department-title departmentss"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu">
+
+    <i class="fa-solid fa-bars"></i>
+
+    <span>All Departments</span>
+
+    <i class="fa-solid fa-chevron-down"></i>
+
+</button>
+
+
+<ul class="department-list  collapse" id="menu">
+
+    <li>
+        <i class="fa-solid fa-fire"></i>
+        Hot Deals
+    </li>
+
+    <li>
+        <i class="fa-solid fa-bolt"></i>
+        Top Selling Products
+    </li>
+
+    <li>
+        <i class="fa-regular fa-lightbulb"></i>
+        Top Featured Products
+    </li>
+    <li class="dropdown position-relative">
+       <i class="fa-solid fa-laptop"></i>
+        Computer & laptop
+        <i class="fa-solid fa-chevron-right arrow"></i>
+         <div class="dropdown-menu mega-menu">
+
+  <div class="row">
+
+  
+    <div class="col-md-2">
+
+      <h6 class="fw-bold mb-2">Display Size</h6>
+
+      <ul class="list-unstyled side-list">
+        <li>17 Inches & Above</li>
+        <li>16 to 16.9 Inches</li>
+        <li>15 to 15.9 Inches</li>
+        <li>14 to 14.9 Inches</li>
+        <li>13 to 13.9 Inches</li>
+        <li>12 to 12.9 Inches</li>
+        <li>11 to 11.9 Inches</li>
+        <li>11 Inches & Under</li>
+      </ul>
+
+      <h6 class="fw-bold mt-3 mb-2">Processor Type</h6>
+
+      <ul class="list-unstyled side-list">
+        <li>Intel Core i7</li>
+        <li>Intel Core i5</li>
+        <li>Intel Xeon</li>
+        <li>Intel Celeron</li>
+      </ul>
+
+    </div>
+
+
+    <div class="col-md-5">
+
+      <div class="product-box d-flex align-items-center">
+
+        <img class="img-fluid" src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/04/p-10-3-600x600.jpg">
+
+        <div>
+          <h6>JBL Everest 710 Gun Metal Front</h6>
+          <span>$134.00</span>
+        </div>
+
+      </div>
+
+      <div class="product-box d-flex align-items-center">
+
+        <img class="img-fluid" src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-03-2.jpg">
+
+        <div>
+          <h6>Grouped Product</h6>
+          <span>$115.00 - $211.00</span>
+        </div>
+
+      </div>
+
+      <div class="product-box d-flex align-items-center">
+
+        <img src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-01-2-600x600.jpg">
+
+        <div>
+          <h6>Variable Product</h6>
+          <span>$97.00</span>
+        </div>
+
+      </div>
+
+    </div>
+
+     <div class="col-md-5">
+
+             <div class="img-laptop-navbar">
+
+      <h6 class="text-newrap mt-4 fw-bold mx-">COMING SOON</h6>
+      <h4 class="mt-4 fw-bold">Laptop Area-51m R2</h4>
+      <button class="btn btn-dark border-50 mt-5">Shop new</button>
+  
+             </div>
+
+
+  </div>
+
+</div>
+           
+    </li>
+<li class="dropdown position-relative">
+        <i class="fa-solid fa-camera"></i>
+        Camera & Photo
+        <i class="fa-solid fa-chevron-right arrow"></i>
+          <div class="dropdown-menu mega-menu ">
+
+<div class="row">
+
+  
+    <div class="col-md-5">
+
+      <h6 class="title">Cameras & Photography</h6>
+
+      <ul class="list-unstyled side-list">
+        <li>All Cameras & Photography</li>
+        <li>Digital SLRs</li>
+        <li>Point & Shoot Cameras</li>
+        <li>Lenses</li>
+        <li>Camera Accessories</li>
+        <li>Security & Surveillance</li>
+        <li>Binoculars & Telescopes</li>
+        <li>Camcorders</li>
+      </ul>
+
+    </div>
+
+
+
+   
+    <div class="col-md-2">
+
+      <h6 class="title">Audio & Video</h6>
+
+      <ul class="list-unstyled side-list">
+        <li>All Audio & Video</li>
+        <li>Headphones & Speakers</li>
+        <li>Home Entertainment Systems</li>
+        <li>MP3 & Media Players</li>
+      </ul>
+
+    </div>
+
+
+
+    
+  
+     <div class="camera-img"></div>
+   
+
+  </div>
+
+</div>
+
+
+
+
+
+    </li>
+
+    <li class="dropdown position-relative">
+        <i class="fa-solid fa-mobile-screen"></i>
+        Smartphone & Tablet
+        <i class="fa-solid fa-chevron-right arrow"></i>
+          <div class="dropdown-menu mega-menu ">
+
+         <div class="mega-menu p-4">
+
+    <div class="row">
+
+        
+        <div class="col-md-4">
+            <h4 class="fw-bold mb-4">Mobiles</h4>
+
+            <ul class="side-list">
+                <li>All Mobile Phones</li>
+                <li>Smartphones</li>
+                <li>Android Mobiles</li>
+                <li>Windows Mobiles</li>
+                <li>Refurbished Mobiles</li>
+                <li>All Mobile Accessories</li>
+                <li>Cases & Covers</li>
+                <li>Screen Protectors</li>
+                <li>Power Banks</li>
+            </ul>
+        </div>
+
+        <div class="col-md-4">
+            <h4 class="fw-bold mb-4">Tablets</h4>
+
+            <ul class="side-list">
+                <li>All Tablets</li>
+                <li>Tablet Accessories</li>
+                <li>Landline Phones</li>
+                <li>Wearable Devices</li>
+            </ul>
+        </div>
+
+    </div>
+
+   
+    <div class="camera2-img"></div>
+
+</div>
+    </li>
+
+    <li>
+        <i class="fa-solid fa-tv"></i>
+        Television & Video
+    </li>
+
+    <li>
+        <i class="fa-solid fa-headphones"></i>
+        Headphones
+    </li>
+
+</ul>
+
+
+
+      </li>
+     
+      <li class="nav-item dropdown">
+
+        <a class="nav-link link-success text-dark dropdown-toggle"
+           href="#"
+           data-bs-toggle="dropdown">
+
+         Home
+        </a>
+
+        <ul class="dropdown-menu">
+
+          <li><a class="dropdown-item" href="#">Home 1</a></li>
+          <li><a class="dropdown-item" href="index.html">Home 2</a></li>
+          <li><a class="dropdown-item" href="#">Home 3</a></li>
+
+        </ul>
+
+      </li>
+
+     
+      <li class="nav-item dropdown position-static">
+
+        <a class="nav-link link-success text-dark dropdown-toggle"
+           href="#"
+           data-bs-toggle="dropdown">
+
+          Shop
+        </a>
+
+        <div class="dropdown-menu mega-menu">
+
+          <div class="row">
+
+           
+            <div class="col-md-3">
+
+              <h5 class="title">SHOP LAYOUTS</h5>
+
+              <ul class="list-unstyled">
+
+                <li><a class="dropdown-item" href="Shop Left Sidebar.html">Shop Left Sidebar</a></li>
+
+                <li><a class="dropdown-item" href="#">Shop Right Sidebar</a></li>
+
+                <li><a class="dropdown-item" href="#">Shop Canvas Filter</a></li>
+
+                <li><a class="dropdown-item" href="#">Shop Fullwidth</a></li>
+
+                <li><a class="dropdown-item" href="ShopTopCategories.html">Shop Top Categories</a></li>
+
+              </ul>
+
+            </div>
+
+           
+            <div class="col-md-3">
+
+              <h5 class="title">CATALOG STYLE</h5>
+
+              <ul class="list-unstyled">
+
+                <li><a class="dropdown-item" href="#">Shop Pagination</a></li>
+
+                <li><a class="dropdown-item" href="ShopLoadmore.html">Shop Loadmore</a></li>
+
+                <li><a class="dropdown-item" href="#">Shop Infinity</a></li>
+
+              </ul>
+
+              <h5 class="title mt-4">SHOP PAGES</h5>
+
+              <ul class="list-unstyled">
+
+                <li><a class="dropdown-item" href="#">Order Tracking</a></li>
+
+                <li><a class="dropdown-item" href="#">Wishlist</a></li>
+
+                <li><a class="dropdown-item" href="#">My Account</a></li>
+
+                <li><a class="dropdown-item" href="#">Checkout</a></li>
+
+                <li><a class="dropdown-item" href="#">Cart</a></li>
+
+              </ul>
+
+            </div>
+
+           
+            <div class="col-md-6">
+
+             <div class="img-laptop-navbar">
+
+      <h6 class="text-newrap mt-4 fw-bold mx-5">COMING SOON</h6>
+      <h5 class="mt-4 mx-5 fw-bold">Laptop Area-51m R2</h5>
+      <button class="btn btn-dark border-50 mt-3 mx-5">Shop new</button>
+  
+             </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </li>
+       <li class="nav-item dropdown position-static">
+
+        <a class="nav-link link-success text-dark dropdown-toggle"
+           href="#"
+           data-bs-toggle="dropdown">
+
+          Product
+        </a>
+
+        <div class="dropdown-menu mega-menu ">
+
+          <div class="row">
+
+           
+            <div class="col-md-3">
+
+              <h5 class="title">PRODUCT TYPES</h5>
+
+              <ul class="list-unstyled">
+
+                <li><a class="dropdown-item" href="groupedProduct.html">Grouped Product</a></li>
+
+                <li><a class="dropdown-item" href="#">Variable Product</a></li>
+
+                <li><a class="dropdown-item" href="#">External Product</a></li>
+
+                <li><a class="dropdown-item" href="#">Countdown Product</a></li>
+
+                <li><a class="dropdown-item" href="#">Simple Product</a></li>
+
+                <li><a class="dropdown-item" href="#">Popup Video</a></li>
+              </ul>
+
+            </div>
+
+           
+            <div class="col-md-3">
+
+              <h5 class="title">PRODUCT STYLE</h5>
+
+              <ul class="list-unstyled">
+
+                <li><a class="dropdown-item" href="#">Left Sidebar</a></li>
+
+                <li><a class="dropdown-item" href="#">Right Sidebar</a></li>
+
+                <li><a class="dropdown-item" href="productfullwidth.html">Fullwidth</a></li>
+
+                  <li><a class="dropdown-item" href="#">Sticky Images</a></li>
+
+                <li><a class="dropdown-item" href="#">Sticky Images 02</a></li>
+
+                <li><a class="dropdown-item" href="#">Sticky Images 03</a></li>
+
+              </ul>
+
+            </div>
+
+            <div class="col-md-3">
+
+              <h5 class="title">PRODUCT STYLE</h5>
+
+              <ul class="list-unstyled">
+
+                <li><a class="dropdown-item" href="#">Sticky Images 04</a></li>
+
+                <li><a class="dropdown-item" href="#">Thumbnails Bottom</a></li>
+
+                <li><a class="dropdown-item" href="#">Thumbnails Left</a></li>
+
+                <li><a class="dropdown-item" href="#">Accordion</a></li>
+
+                <li><a class="dropdown-item" href="product-carousel.html">Carousel</a></li>
+
+              </ul>
+
+            </div>
+          </div>
+
+        </div>
+
+      </li>
+
+
+     
+      <li class="nav-item dropdown">
+
+        <a class="nav-link link-success text-dark dropdown-toggle"
+           href="#"
+           data-bs-toggle="dropdown">
+
+          Blog
+        </a>
+
+        <ul class="dropdown-menu">
+
+          <li><a class="dropdown-item" href="Blog  Grid Full.html">Blog – Grid Full</a></li>
+
+          <li><a class="dropdown-item" href="#">Blog – Grid Sidebar</a></li>
+
+          <li><a class="dropdown-item" href="#">Blog – List 01</a></li>
+
+              <li><a class="dropdown-item" href="#">Blog – List 02</a></li>
+
+          <li><a class="dropdown-item" href="Detail Post.html">Detail Post</a></li>
+
+        </ul>
+
+      </li>
+
+     
+        <li class="nav-item dropdown">
+
+        <a class="nav-link link-success text-dark dropdown-toggle"
+           href="#"
+           data-bs-toggle="dropdown">
+
+          Pages
+        </a>
+
+        <ul class="dropdown-menu">
+
+          <li><a class="dropdown-item" href="about.html">About</a></li>
+
+          <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+
+          <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+
+            <li><a class="dropdown-item" href="error.html">Error</a></li>
+
+        </ul>
+
+      </li>
+     <li class="nav-item dropdown position-relative">
+  <a class="nav-link discount-btn" href="#">
+        Discount 50% All Products
+    </a>
+
+    <div class="discount-menu">
+
+               <div class="products-wrapper">
+
+    <button class="prev-btn">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <div class="products-track">
+
+          
+                 <div class="product-item">
+                 <div class="card product-card shadow border-0">
+
+        <span class="discoun"></span>
+
+        <div class="floating-icons">
+
+            <div class="icon-box">
+               <i class="fa-regular fa-heart" style="color: rgb(255, 255, 255);"></i>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-chart-simple" style="color: rgb(244, 245, 248);"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="fa-solid fa-expand" style="color: rgb(253, 254, 255);"></i>
+            </div>
+
+
+        </div>
+
+        <div class="img-box">
+
+            <img class="product-img img1"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/04/p-10.jpg">
+
+            <img class="product-img img2"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/04/p-10-3-600x600.jpg">
+
+        </div>
+
+        <div class="card-body">
+
+            <p class="category">
+               Headphones
+            </p>
+
+            <h5 class="product-title">
+               JBL Everest 710 Gun Metal Front
+            </h5>
+
+            <div class="stars">
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+            </div>
+
+            <div class="price">
+                <span class="old-pric"></span>
+              $134.00
+            </div>
+
+            <button class="btn-cart">
+                Add to cart
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+  <div class="product-item">
+<div class="card product-card shadow border-0">
+
+        <span class="discoun"></span>
+
+        <div class="floating-icons">
+
+            <div class="icon-box">
+               <i class="fa-regular fa-heart" style="color: rgb(255, 255, 255);"></i>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-chart-simple" style="color: rgb(244, 245, 248);"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="fa-solid fa-expand" style="color: rgb(253, 254, 255);"></i>
+            </div>
+
+
+        </div>
+
+        <div class="img-box">
+
+            <img class="product-img img1"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-03.jpg">
+
+            <img class="product-img img2"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-03-2-600x600.jpg">
+
+        </div>
+
+        <div class="card-body">
+
+            <p class="category">
+               Smartwatches
+            </p>
+
+            <h5 class="product-title">
+               Grouped Product
+            </h5>
+
+            <div class="stars">
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+            </div>
+
+            <div class="price">
+                <span class="old-pric">$115.00</span>
+                $211.00
+            </div>
+
+            <button class="btn-cart">
+                View products
+            </button>
+
+        </div>
+
+</div>
+  </div>
+    <div class="product-item">
+   <div class="card product-card shadow border-0">
+
+        <span class="discount">-22%</span>
+
+        <div class="floating-icons">
+
+            <div class="icon-box">
+               <i class="fa-regular fa-heart" style="color: rgb(255, 255, 255);"></i>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-chart-simple" style="color: rgb(244, 245, 248);"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="fa-solid fa-expand" style="color: rgb(253, 254, 255);"></i>
+            </div>
+
+
+        </div>
+
+        <div class="img-box">
+
+            <img class="product-img img1"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-12-5.jpg">
+
+            <img class="product-img img2"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-01-2-600x600.jpg">
+
+        </div>
+
+        <div class="card-body">
+
+            <p class="category">
+                Music & Video Games
+            </p>
+
+            <h5 class="product-title">
+                Variable Product
+            </h5>
+
+            <div class="stars">
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+            </div>
+
+            <div class="price">
+                <span class="old-price">$125.00</span>
+                $97.00
+            </div>
+
+            <button class="btn-cart">
+                Add to cart
+            </button>
+
+        </div>
+   </div>
+    </div>
+        <div class="product-item">
+    <div class="card product-card shadow border-0">
+
+        <span class="discoun"></span>
+
+        <div class="floating-icons">
+
+            <div class="icon-box">
+               <i class="fa-regular fa-heart" style="color: rgb(255, 255, 255);"></i>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-chart-simple" style="color: rgb(244, 245, 248);"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="fa-solid fa-expand" style="color: rgb(253, 254, 255);"></i>
+            </div>
+
+
+        </div>
+
+        <div class="img-box">
+
+            <img class="product-img img1"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-07-3.jpg">
+
+            <img class="product-img img2"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-07.jpg">
+
+        </div>
+
+        <div class="card-body">
+
+            <p class="category">
+                MUSIC & VIDEO GAMES
+            </p>
+
+            <h5 class="product-title">
+               Vifa Helsinki Dusty Rose Front
+            </h5>
+
+            <div class="stars">
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+            </div>
+
+            <div class="price">
+                <span class="old-pric"></span>
+                $130.00
+            </div>
+
+            <button class="btn-cart">
+                Add to cart
+            </button>
+
+        </div>
+    </div>
+    </div>
+        <div class="product-item">
+    <div class="card product-card shadow border-0">
+
+        <span class="discoun"></span>
+
+        <div class="floating-icons">
+
+            <div class="icon-box">
+               <i class="fa-regular fa-heart" style="color: rgb(255, 255, 255);"></i>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-chart-simple" style="color: rgb(244, 245, 248);"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="fa-solid fa-expand" style="color: rgb(253, 254, 255);"></i>
+            </div>
+
+
+        </div>
+
+        <div class="img-box">
+
+            <img class="product-img img1"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-07-4.jpg">
+
+            <img class="product-img img2"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-07-3.jpg">
+
+        </div>
+
+        <div class="card-body">
+
+            <p class="category">
+                MUSIC & VIDEO GAMES
+            </p>
+
+            <h5 class="product-title">
+               Vifa Helsinki Dusty Rose Front
+            </h5>
+
+            <div class="stars">
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+            </div>
+
+            <div class="price">
+                <span class="old-pric"></span>
+                $130.00
+            </div>
+
+            <button class="btn-cart">
+                Add to cart
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+  <div class="product-item">
+<div class="card product-card shadow border-0">
+
+        <span class="discoun"></span>
+
+        <div class="floating-icons">
+
+            <div class="icon-box">
+               <i class="fa-regular fa-heart" style="color: rgb(255, 255, 255);"></i>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-chart-simple" style="color: rgb(244, 245, 248);"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="fa-solid fa-expand" style="color: rgb(253, 254, 255);"></i>
+            </div>
+
+
+        </div>
+
+        <div class="img-box">
+
+            <img class="product-img img1"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-13-2.jpg">
+
+            <img class="product-img img2"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-13-600x600.jpg">
+
+        </div>
+
+        <div class="card-body">
+
+            <p class="category">
+              Home Appliances
+            </p>
+
+            <h5 class="product-title">
+                Foot Portable Mini Washing Machine
+            </h5>
+
+            <div class="stars">
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+            </div>
+
+            <div class="price">
+                <span class="old-pric"></span>
+               $169.00
+            </div>
+
+            <button class="btn-cart">
+                Buy product
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+    </div>
+    
+   <button class="next-btn">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+</div>
+      </li>
+</ul>
+</div>
+</nav>
+</section>
+
+ <class="container">
+   <div class="foto-shop">
+
+  <div class="d-flex">
+<a class="text-white text-decoration-non" href="nav-bar.html">Home ></a>
+<a class="text-decoration-non text-white px-2" href="">Smartphone & Tablet ></a><span><a class="text-decoration-non text-color " href="">Xiaomi Redmi Note 10 Pro</a></span>
+  </div>
+   </div>
+<section class="product-fullwidth">
+
+ <section class="mt-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-7">
+            <div class="product-gallery d-flex justify-content-center gap-3">
+              <div class="thumbnails d-flex flex-column gap-3">
+                <img
+                  width="85px"
+                  src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-06-300x300.jpg"
+                  class="thumb active shadow-sm border"
+                  onclick="changeImage(this)"
+                  style="cursor: pointer"
+                />
+                <img
+                  width="85px"
+                  src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-06-2-300x300.jpg"
+                  class="thumb shadow-sm border"
+                  onclick="changeImage(this)"
+                  style="cursor: pointer"
+                />
+                <img
+                  width="85px"
+                  src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-06-3-300x300.jpg"
+                  class="thumb shadow-sm border"
+                  onclick="changeImage(this)"
+                  style="cursor: pointer"
+                />
+                <img
+                  width="85px"
+                  src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-06-4-300x300.jpg"
+                  class="thumb shadow-sm border"
+                  onclick="changeImage(this)"
+                  style="cursor: pointer"
+                />
+              </div>
+
+              <div
+                class="main-img-container zoom-container position-relative border"
+                style="position: relative"
+              >
+                <img
+                  id="main-product-img"
+                  src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-06.jpg"
+                  alt="Ürün"
+                />
+
+                <button
+                  class="btn btn-light position-absolute bottom-0 end-0 m-2 rounded-circle shadow"
+                  data-bs-toggle="modal"
+                  data-bs-target="#lightboxModal"
+                >
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+                <button
+                  class="btn btn-light position-absolute bottom-0 start-0 m-2 rounded-circle shadow"
+                  data-bs-toggle="modal"
+                  data-bs-target="#videoModal"
+                >
+                  <i class="fa-solid fa-play"></i>
+                </button>
+                <div class="vide">
+                  <div
+                    class="modal fade"
+                    id="videoModal"
+                    tabindex="-1"
+                    aria-hidden="true"
+                  >
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                      <div class="modal-content bg-black border-0">
+                        <div class="modal-header border-0">
+                          <button
+                            type="button"
+                            class="btn-close btn-close-white"
+                            data-bs-dismiss="modal"
+                            aria-label="Close"
+                          ></button>
+                        </div>
+                        <div class="modal-body p-0">
+                          <div class="ratio ratio-16x9">
+                            <iframe
+                              src="https://www.youtube.com/embed/AnrtioFB07Q"
+                              title="YouTube video player"
+                              frameborder="0"
+                              allow="
+                                accelerometer;
+                                autoplay;
+                                clipboard-write;
+                                encrypted-media;
+                                gyroscope;
+                                picture-in-picture;
+                              "
+                              allowfullscreen
+                            >
+                            </iframe>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-5">
+            <div class="grouped-product-text">
+              <div
+                class="text-h1-product position-relative d-flex align-items-center justify-content-between"
+              >
+                <h1 class="fw-bolder mb-3">Xiaomi Redmi Note 10 Pro</h1>
+                <div class="deal-of-day-home-in position-relative">
+                  <button
+                    class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carousel-product"
+                    data-bs-slide="next"
+                  >
+                    <span
+                      style="background-color: #123a04"
+                      class="carousel-control-next-icon rounded-circle p-3"
+                      aria-hidden="true"
+                    ></span>
+                    <span class="visually-hidden">Next</span>
+                  </button>
+                  <button
+                    style="transform: translateX(-45px)"
+                    class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carousel-product"
+                    data-bs-slide="prev"
+                  >
+                    <span
+                      style="background-color: #123a04"
+                      class="carousel-control-prev-icon rounded-circle p-3"
+                      aria-hidden="true"
+                    ></span>
+                    <span class="visually-hidden">Previous</span>
+                  </button>
+                </div>
+              </div>
+              <span class="fs-5 fw-bold" style="color: #56b533"
+                >$115.00 - $211.00</span
+              >
+              <div class="stars mt-1">
+                <i class="fa-solid fa-star" style="color: rgb(255, 222, 4)"></i>
+                <i class="fa-solid fa-star" style="color: rgb(255, 222, 4)"></i>
+                <i class="fa-solid fa-star" style="color: rgb(255, 222, 4)"></i>
+                <i class="fa-solid fa-star" style="color: rgb(255, 222, 4)"></i>
+                <i class="fa-solid fa-star"></i>
+                <span class="text-dark opacity-75">(1)</span>
+              </div>
+              <hr class="mt-4" />
+              <div class="product-add-0805">
+                <p class="opacity-75" style="font-size: 15px">
+                  Every musical score needs a maestro to achieve true perfection
+                  – the Jazzmaster Maestro Small Second is ready to take on that
+                  role. The model is an instrument of pure elegance with finely
+                  marked digits and tapered hands reminiscent of a conductor’s
+                  baton in action.
+                </p>
+                <div class="inpu-product">
+                  <div class="inpu-product-in-1">
+                    <div
+                      class="product-picker mt-4 d-flex justify-content-between align-items-center"
+                    >
+                      <div
+                        class="input-container d-flex align-items-center border rounded overflow-hidden"
+                        style="width: 120px"
+                      >
+                        <input
+                          type="text"
+                          class="form-control border-0 text-center bg-transparent fs-6"
+                          value="0"
+                          id="pickerInput"
+                          readonly
+                          style="box-shadow: none"
+                        />
+
+                        <div class="d-flex flex-column border-start">
+                          <button
+                            class="btn btn-plus py-1 px-3 border-bottom rounded-0"
+                            type="button"
+                            onclick="changeValue(1)"
+                          >
+                            +
+                          </button>
+                          <button
+                            class="btn btn-minus py-1 px-3 rounded-0"
+                            type="button"
+                            onclick="changeValue(-1)"
+                          >
+                            -
+                          </button>
+                        </div>
+                      </div>
+                      <p class="fw-bold mt-3 me-4" style="font-size: 16px">
+                        Realme Watch 2 Smart Watch 2
+                      </p>
+                      <span class="fs-5 fw-bold me-3" style="color: #56b533">
+                        $211.00</span
+                      >
+                    </div>
+                  </div>
+                  <div class="inpu-product-in-2">
+                    <div
+                      class="product-picker mt-4 d-flex justify-content-between align-items-center"
+                    >
+                      <div
+                        class="input-container d-flex align-items-center border rounded overflow-hidden"
+                        style="width: 120px"
+                      >
+                        <input
+                          type="text"
+                          class="form-control border-0 text-center bg-transparent fs-6"
+                          value="0"
+                          id="pickerInput"
+                          readonly
+                          style="box-shadow: none"
+                        />
+
+                        <div class="d-flex flex-column border-start">
+                          <button
+                            class="btn btn-plus py-1 px-3 border-bottom rounded-0"
+                            type="button"
+                            onclick="changeValue(1)"
+                          >
+                            +
+                          </button>
+                          <button
+                            class="btn btn-minus py-1 px-3 rounded-0"
+                            type="button"
+                            onclick="changeValue(-1)"
+                          >
+                            -
+                          </button>
+                        </div>
+                      </div>
+                      <p class="fw-bold mt-3" style="font-size: 16px">
+                        Solo3 Wireless On-Ear Headphones
+                      </p>
+                      <div
+                        class="product-inpu-span d-flex flex-column align-items-center"
+                      >
+                        <span class="fs-5 fw-bold" style="color: #56b533">
+                          $115.00</span
+                        ><span class="fs-6 fw-bold" style="color: #b57f33">
+                          100 in stock</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <button
+                  class="btn px-5 py-2 text-white fw-bold btn-contact mt-4 rounded-pill"
+                  style="background-color: #56b533; font-size: 16px"
+                >
+                  Add to cart
+                </button>
+                <button
+                  class="btn px-5 py-2 w-100 text-white fw-bold btn-contact mt-3 rounded-pill"
+                  style="background-color: #56b533; font-size: 16px"
+                >
+                  Buy Now
+                </button>
+                <div class="grouped-product-i mt-2">
+                  <div class="i-1 d-flex gap-4">
+                    <span class="mt-2"
+                      ><a
+                        class="contact-0805-ahref text-decoration-none text-dark"
+                        href="#"
+                        ><i class="fa-solid fa-chart-column me-1"></i>
+                        Compare</a
+                      ></span
+                    >
+                    <span class="mt-2"
+                      ><a
+                        class="contact-0805-ahref text-decoration-none text-dark"
+                        href="#"
+                        ><i class="fa-solid fa-heart me-1"></i> Add to
+                        wishlist</a
+                      ></span
+                    >
+                  </div>
+                  <div class="i-1 d-flex gap-3 mt-2">
+                    <span class="mt-2" style="font-size: 18px"
+                      >Share Link:</span
+                    >
+                    <div
+                      class="floating-icons-1 d-flex justify-content-center align-items-center gap-3 mt-2"
+                    >
+                      <div class="icon-box-1-product rounded-pill">
+                        <i
+                          class="fa-brands fa-square-facebook"
+                          title="Facebook"
+                        ></i>
+                      </div>
+                      <div class="icon-box-1-product rounded-pill">
+                        <i class="fa-brands fa-x-twitter" title="Twitter"></i>
+                      </div>
+                      <div class="icon-box-1-product rounded-pill">
+                        <i class="fa-brands fa-linkedin" title="Linkedin"></i>
+                      </div>
+                      <div class="icon-box-1-product rounded-pill">
+                        <i class="fa-brands fa-tumblr" title="Tumblr"></i>
+                      </div>
+                      <div class="icon-box-1-product rounded-pill">
+                        <i
+                          class="fa-brands fa-pinterest-p"
+                          title="Pinterest"
+                        ></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <hr class="mt-4" />
+              <div class="grouped-product-sku mt-4">
+                <div class="product-sku-in d-flex flex-column">
+                  <div class="product-sku-1 d-flex align-items-center">
+                    <span
+                      class="mt-2 me-2 fw-semibold text-uppercase"
+                      style="font-size: 16px"
+                      >SKU:</span
+                    >
+                    <span class="mt-2 opacity-75" style="font-size: 15px"
+                      >A0019</span
+                    >
+                  </div>
+                  <div class="product-sku-2 d-flex align-items-center">
+                    <span
+                      class="mt-2 me-2 fw-semibold text-uppercase"
+                      style="font-size: 16px"
+                      >Category:</span
+                    >
+                    <span
+                      class="mt-2 opacity-75 product-sku-2-2"
+                      style="font-size: 15px"
+                      ><div class="deal-of-day-home-in mt-1">
+                        <a class="text-dark fw-semibold ahref" href="#"
+                          >Smartwatches</a
+                        >
+                      </div></span
+                    >
+                  </div>
+                  <div class="product-sku-1 d-flex align-items-center">
+                    <span
+                      class="mt-2 me-4 fw-semibold text-uppercase"
+                      style="font-size: 16px"
+                      ><div class="deal-of-day-home-in mt-1">
+                        <a class="text-dark fw-semibold ahref" href="#"
+                          >Delivery and return</a
+                        >
+                      </div></span
+                    >
+                    <span
+                      class="mt-2 me-2 fw-semibold text-uppercase"
+                      style="font-size: 16px"
+                      ><div class="deal-of-day-home-in mt-1">
+                        <a class="text-dark fw-semibold ahref" href="#"
+                          >Shipping Information</a
+                        >
+                      </div></span
+                    >
+                  </div>
+                  <div class="product-sku-1 d-flex align-items-center">
+                    <div class="deal-of-day-home-in mt-1">
+                      <span
+                        class="mt-2 me-2 fw-semibold text-uppercase"
+                        style="font-size: 16px"
+                        ><div class="deal-of-day-home-in mt-1">
+                          <a class="text-dark fw-semibold ahref" href="#"
+                            >Composition and care</a
+                          >
+                        </div></span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+   
+    <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-fullscreen modal-dialog-centered">
+        <div
+          class="modal-content bg-dark text-white border-0"
+          style="background-color: rgba(0, 0, 0, 0.9) !important"
+        >
+          <button
+            type="button"
+            class="btn-close btn-close-white position-absolute top-0 end-0 m-4"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+            style="z-index: 9999 !important; position: relative"
+          ></button>
+
+          <div
+            class="modal-body d-flex align-items-center justify-content-center"
+          >
+            <div
+              id="lightboxCarousel"
+              class="carousel slide w-75"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner text-center">
+                <div class="carousel-item active">
+                  <img
+                    src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-03.jpg"
+                    class="img-fluid"
+                    style="max-height: 80vh"
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/06/p-03-2.jpg"
+                    class="img-fluid"
+                    style="max-height: 80vh"
+                  />
+                </div>
+              </div>
+
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#lightboxCarousel"
+                data-bs-slide="prev"
+              >
+                <span class="carousel-control-prev-icon"></span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#lightboxCarousel"
+                data-bs-slide="next"
+              >
+                <span class="carousel-control-next-icon"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+
+ 
+    <section class="groupe-product-description">
+      <div class="groupe-product-description-in">
+        <div class="container">
+         <ul class="nav nav-tabs border-0 mb-4" id="myTab" role="tablist">
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="desc-tab" data-bs-toggle="tab"
+      data-bs-target="#desc" type="button">
+      DESCRIPTION
+    </button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="info-tab" data-bs-toggle="tab"
+      data-bs-target="#info" type="button">
+      ADDITIONAL INFORMATION
+    </button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="review-tab" data-bs-toggle="tab"
+      data-bs-target="#review" type="button">
+      REVIEWS (0)
+    </button>
+  </li>
+
+</ul>
+
+
+
+<div class="tab-content mt-4">
+
+ 
+  <div class="tab-pane fade show active" id="desc">
+
+    <h6 class="fw-bold mb-3">Product information</h6>
+
+    <p class="text-secondary">
+     Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+    </p>
+
+    <div class="row mt-5">
+
+      <div class="col-md-6">
+        <h6 class="fw-bold mb-3">Why choose product?</h6>
+
+        <ul>
+          <li class="lead">Creat by cotton fibric with soft and smooth</li>
+          <li class="lead">Simple, Configurable (e.g. size, color, etc.), bundled</li>
+          <li class="lead">Downloadable/Digital Products, Virtual Products</li>
+        </ul>
+
+        <h6 class="fw-bold mt-4">Lining</h6>
+
+        <p class="lead">100% Polyester, Main: 100% Polyester.</p>
+      </div>
+
+      <div class="col-md-6">
+        <h6 class="fw-bold mb-3">Sample Number List</h6>
+
+        <ol>
+          <li class="lead">Create Store-specific attrittbutes on the fly</li>
+          <li class="lead">Simple, Configurable (e.g. size, color, etc.), bundled</li>
+          <li class="lead">Downloadable/Digital Products, Virtual Products</li>
+        </ol>
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="tab-pane fade" id="info">
+
+    <table class="table">
+      <tbody>
+        <tr>
+          <th>Weight</th>
+          <td>1 kg</td>
+        </tr>
+
+        <tr>
+          <th>Dimensions</th>
+          <td>70 × 40 × 60 cm</td>
+        </tr>
+
+        <tr>
+          <th>Material</th>
+          <td>Metal</td>
+        </tr>
+
+        <tr>
+          <th>Color</th>
+          <td>Black, Brown, White</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+
+
+  <div class="tab-pane fade" id="review">
+
+    <h3 class="mb-4">
+      Be the first to review “Xiaomi Redmi Note 10 Pro”
+    </h3>
+
+    <input type="text" class="form-control mb-3" placeholder="Name">
+
+    <input type="email" class="form-control mb-3" placeholder="Email">
+
+    <textarea class="form-control mb-3" rows="5"
+      placeholder="Your Review"></textarea>
+
+    <button class="btn btn-success px-4">
+      Submit
+    </button>
+
+  </div>
+
+</div>
+
+
+        </div>
+      </div>
+       
+      <h1 class="text-center mt-5">Related Products</h1>
+    </section>
+  
+
+ 
+    <section class="related-product-grouped mb-5">
+      <div class="related-product-grouped-in">
+        <div class="container">
+          <div class="row d-flex ">
+            <div class="col-md-4">
+             <div class="card product-card shadow border-0">
+
+        <span class="discount">-3%</span>
+
+        <div class="floating-icons">
+
+            <div class="icon-box">
+               <i class="fa-regular fa-heart" style="color: rgb(255, 255, 255);"></i>
+            </div>
+
+            <div class="icon-box">
+                <i class="fa-solid fa-chart-simple" style="color: rgb(244, 245, 248);"></i>
+            </div>
+
+            <div class="icon-box">
+              <i class="fa-solid fa-expand" style="color: rgb(253, 254, 255);"></i>
+            </div>
+
+
+        </div>
+
+        <div class="img-box">
+
+            <img class="product-img img1"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-08.jpg">
+
+            <img class="product-img img2"
+            src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2022/05/p-08-2-600x600.jpg">
+
+        </div>
+
+        <div class="card-body">
+
+            <p class="category">
+              Smartphone & Tablet
+            </p>
+
+            <h5 class="product-title">
+               Xiaomi Redmi Note 10 Pro
+            </h5>
+
+            <div class="stars">
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+                <i class="fa-solid fa-star active"></i>
+            </div>
+
+            <div class="price">
+                <span class="old-price">$240.00</span>
+                $232.00
+            </div>
+
+            <button class="btn-cart">
+                Select options
+            </button>
+
+        </div>
+
+    </div>
+</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+</section>
+
+
+
+
+
+  
+
+<section class="icon-3">
+<div class="modal fade" id="loginModal" tabindex="-1">
+
+  <div class="modal-dialog modal-dialog-centered">
+
+    <div class="modal-content p-4">
+
+      <div class="modal-header border-0">
+
+        <h2 class="fw-bold mx-auto">Login</h2>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="modal">
+        </button>
+
+      </div>
+
+      <div class="modal-body">
+
+        <input type="text"
+               class="form-control mb-3"
+               placeholder="Username or Email">
+
+        <input type="password"
+               class="form-control mb-3"
+               placeholder="Password">
+
+        <div class="d-flex justify-content-between mb-3">
+
+          <div>
+            <input type="checkbox">
+            Remember me
+          </div>
+
+          <a href="#" class="text-dark">
+            Lost your password?
+          </a>
+
+        </div>
+
+        <button class="btn btn-success w-100 rounded-pill">
+          LOG IN
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartMenu">
+
+  <div class="offcanvas-header bg-success text-white">
+
+    <h5>Your Cart</h5>
+
+    <button type="button"
+            class="btn-close btn-close-white"
+            data-bs-dismiss="offcanvas">
+    </button>
+
+  </div>
+
+  <div class="offcanvas-body">
+
+    <h4 class="text-success">$0.00</h4>
+
+    <button class="btn btn-dark w-100 rounded-pill mt-3">
+      Continue shopping
+    </button>
+
+  </div>
+
+
+  <div class="modal fade" id="loginModal" tabindex="-1">
+
+  <div class="modal-dialog modal-dialog-centered">
+
+    <div class="modal-content p-4">
+
+      <div class="modal-header border-0">
+
+        <h2 class="fw-bold mx-auto">Login</h2>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="modal">
+        </button>
+
+      </div>
+
+      <div class="modal-body">
+
+        <input type="text"
+               class="form-control mb-3"
+               placeholder="Username or Email">
+
+        <input type="password"
+               class="form-control mb-3"
+               placeholder="Password">
+
+        <div class="d-flex justify-content-between mb-3">
+
+          <div>
+            <input type="checkbox">
+            Remember me
+          </div>
+
+          <a href="#" class="text-dark">
+            Lost your password?
+          </a>
+
+        </div>
+
+        <button class="btn btn-success w-100 rounded-pill">
+          LOG IN
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartMenu">
+
+  <div class="offcanvas-header bg-success text-white">
+
+    <h5>Your Cart</h5>
+
+    <button type="button"
+            class="btn-close btn-close-white"
+            data-bs-dismiss="offcanvas">
+    </button>
+
+  </div>
+
+  <div class="offcanvas-body">
+
+    <h4 class="text-success">$0.00</h4>
+
+    <button class="btn btn-dark w-100 rounded-pill mt-3">
+      Continue shopping
+    </button>
+
+  </div>
+
+</div>
+</section>
+  <section class="newsletter-section">
+
+   <div class="newsletter-content">
+
+      <div class="newsletter-text">
+
+         <i class="fa-regular fa-envelope"></i>
+
+         <div>
+            <h3>Join Our Newsletter</h3>
+            <p>Get the latest deals, updates & more</p>
+         </div>
+
+      </div>
+
+      <div class="newsletter-form">
+
+         <input type="email" placeholder="Enter your email">
+
+         <button>SUBSCRIBE</button>
+
+      </div>
+
+      <div class="social-icons">
+
+         <i class="fa-brands fa-facebook-f"></i>
+         <i class="fa-brands fa-x-twitter"></i>
+         <i class="fa-brands fa-instagram"></i>
+         <i class="fa-brands fa-linkedin-in"></i>
+
+      </div>
+
+   </div>
+
+</section>
+
+
+<section id="footer" class="footer-section">
+   <div class="container-fulid">
+<div class="row">
+<div class="col-md-4 mt-5">
+   <ul class="list-unstyled">
+        <li class="fw-bold"><a  class="text-decoration-none link-footer ms-5 fs-6 mt-3" href="">Contact info</a></li>
+        <li class=""><a  class="text-decoration-none link-footer ms-5 fs-6 mt-3" href=""> Sales@support.com</a></li>
+        <li class=""> <a class="text-decoration-none link-footer ms-5 fs-6 mt-3"  href="">+ (1900) 555 9999</a></li>
+        <li class=""> <a class="text-decoration-none link-footer ms-5 fs-6 mt-3"  href="">My Company, 42 Puffin Street</a></li>
+        <li class=""> <a class="text-decoration-none link-footer ms-5 fs-6 mt-3"  href="">12345 Puffinville France</a></li>
+        <li class=""> <a class="text-decoration-none link-footer ms-5 fs-6 mt-3"  href=""><span><img src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/03/pay.png" alt=""></span></a></li>
+       </ul>
+</div>
+<div class="col-md-2 mt-5">
+    <div class="">
+       <ul class="list-unstyled">
+        <li class="fw-bold"><a  class="text-decoration-none link-footer fs-6 mt-3" href="">My Account</a></li>
+        <li class=""><a  class="text-decoration-none link-footer lead fs-6 mt-3" href="">About</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Contact</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">My Account</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Return Policy</a></li>
+      <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">My orders</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Shipping</a></li>
+       </ul>
+    </div>
+</div>
+<div class="col-md-2 mt-5">
+    <div class=" list-unstyled">
+        <ul class="list-unstyled" >
+         <li class="fw-bold"><a class="text-decoration-none link-footer fs-6 mt-3"href="">Policies</a></li>
+        <li class=""><a  class="text-decoration-none link-footer lead fs-6 mt-3" href="">FAQ</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3" href="">Contact</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Tracking Order</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Shipping Options</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Order Status</a></li>
+                <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Shipping Info </a></li>
+        </ul>
+    </div>
+</div>
+<div class="col-md-2 mt-5">
+    <div class="" >
+        <ul class="list-unstyled">
+          <li class="fw-bold"><a class="text-decoration-none link-footer fs-6 mt-3"  href="">Our Services</a> </li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Shipping & Returns</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Secure Shopping</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Affiliates</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Contact</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Advanced Search</a></li>
+          <li class=""> <a class="text-decoration-non link-footer lead fs-6 mt-3"  href="">Terms & Condition </a></li>
+        </ul>
+    </div>
+</div>
+     <div class="col-md-2 mt-5">
+    <div class="" >
+        <ul class="list-unstyled">
+          <li class="fw-bold"><a class="text-decoration-none link-footer fs-6 mt-3"  href="">Download App!</a></li>
+        <li class="text-nowrap"> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">App is now available on Google</a></li>
+        <li class="text-nowrap"> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href="">Play & App Store. Get it now.</a></li>
+        <li class=""> <a class="text-decoration-none link-footer lead fs-6 mt-3"  href=""><span class="d-flex gap-1">
+         <img src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/03/app-01.png" alt="">
+      <img src="https://mygoalthemes.com/demo/elecgreen/wp-content/uploads/2021/03/app-02.png" alt="">
+      </span></a></li>
+      
+        </ul>
+    </div>
+</div>
+     </div>
+     <hr>
+<p class="text-center text-white">Copyfooter 2026 Elecgreen – All Rights Reserved.</p>
+
+
+     </section>
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+   <script src="nav-bar.js"></script>
+   <script src="./javascript.js"></script>
+</body>
+</html>
